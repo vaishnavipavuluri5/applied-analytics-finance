@@ -2,5 +2,5 @@
 
 
 
-Our project is 
+Our project is about finance
 
