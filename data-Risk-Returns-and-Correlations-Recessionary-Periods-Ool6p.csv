@@ -1,0 +1,22 @@
+﻿X.1,Aug 1929 to March 1933,Nov 1973 to March 1975,Jan 1980 to July 1980,July 1981 to Nov 1982,July 1990 to March 1991,March 2001 to Nov 2001,Dec 2007 to June 2009,Feb 2020 to Apr 2020
+GDP Decline % (Peak to Trough),"<span style=""color: rgb(228, 37, 19);"">–26.7</span>","<span style=""color: rgb(228, 37, 19);"">–3.2</span>","<span style=""color: rgb(228, 37, 19);"">–2.2</span>","<span style=""color: rgb(228, 37, 19);"">–2.7</span>","<span style=""color: rgb(228, 37, 19);"">–1.4</span>","<span style=""color: rgb(228, 37, 19);"">–0.3</span>","<span style=""color: rgb(228, 37, 19);"">–5.1</span>","<span style=""color: rgb(228, 37, 19);"">–19.2</span>"
+Correlation Coefficient,,,,,,,,
+Stocks,1,1,1,1,1,1,1,n/a
+Bonds,0.07,"<span style=""color: rgb(228, 37, 19);"">–0.02</span>",0.16,0.65,0.55,"<span style=""color: rgb(228, 37, 19);"">–0.56</span>",0.34,n/a
+60/40 Portfolio,0.99,0.99,0.88,0.97,1,0.99,0.99,n/a
+Diversified Portfolio,n/a,n/a,0.87,0.9,0.92,0.95,0.94,n/a
+Total Return % (Annualized),,,,,,,,
+Stocks,"<span style=""color: rgb(228, 37, 19);"">–31.13</span>","<span style=""color: rgb(228, 37, 19);"">–13.12</span>",16.39,10,7.64,"<span style=""color: rgb(228, 37, 19);"">–7.26</span>","<span style=""color: rgb(228, 37, 19);"">-23.63</span>","<span style=""color: rgb(228, 37, 19);"">–10.10</span>"
+Bonds,4.94,5.8,8.01,24.76,9.1,6.43,5.14,2.98
+60/40 Portfolio,"<span style=""color: rgb(228, 37, 19);"">–17.21</span>","<span style=""color: rgb(228, 37, 19);"">–4.36</span>",13.04,15.9,8.6,"<span style=""color: rgb(228, 37, 19);"">–1.50</span>","<span style=""color: rgb(228, 37, 19);"">-11.36</span>","<span style=""color: rgb(228, 37, 19);"">–4.81</span>"
+Diversified Portfolio,n/a,n/a,12.21,12.07,6.53,"<span style=""color: rgb(228, 37, 19);"">–2.91</span>","<span style=""color: rgb(228, 37, 19);"">–10.00</span>","<span style=""color: rgb(228, 37, 19);"">–6.93</span>"
+Standard Deviation,,,,,,,,
+Stocks,46.27,26.28,20.06,18.66,18.29,21.29,24.71,n/a
+Bonds,3.13,4.68,20.17,9.81,3.2,4.03,4.86,n/a
+60/40 Portfolio,25.52,14.61,15.65,13.71,11.51,10.83,14.83,n/a
+Diversified Portfolio,n/a,n/a,19.19,12.3,9.95,9.47,17.7,n/a
+Sharpe Ratio,,,,,,,,
+Stocks,n/a,"<span style=""color: rgb(228, 37, 19);"">–0.70</span>",0.8,"<span style=""color: rgb(228, 37, 19);"">–0.06</span>",0.24,"<span style=""color: rgb(228, 37, 19);"">–0.53</span>","<span style=""color: rgb(228, 37, 19);"">–1.00</span>",n/a
+Bonds,n/a,"<span style=""color: rgb(228, 37, 19);"">–0.40</span>",0.17,1.04,1.48,1.24,0.8,n/a
+60/40 Portfolio,n/a,"<span style=""color: rgb(228, 37, 19);"">–0.75</span>",0.66,0.25,0.4,"<span style=""color: rgb(228, 37, 19);"">–0.45</span>","<span style=""color: rgb(228, 37, 19);"">–0.81</span>",n/a
+Diversified Portfolio,n/a,n/a,0.5,"<span style=""color: rgb(228, 37, 19);"">–0.01</span>",0.19,"<span style=""color: rgb(228, 37, 19);"">–0.73</span>","<span style=""color: rgb(228, 37, 19);"">–0.57</span>",n/a
