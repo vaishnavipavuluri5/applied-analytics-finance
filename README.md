@@ -79,4 +79,8 @@ End with a short answer to your question.
 
 
 
+<<<<<<< HEAD
+=======
+Our project is about finance
+>>>>>>> e1f395830825b93a9b028b3371fa6d45c2ec6c87
 
