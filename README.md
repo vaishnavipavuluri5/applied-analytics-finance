@@ -1,6 +1,6 @@
-\# \[Project Title]
+\# \[Group 2: Finance & Assets Data Visualization]
 
-\*\*Team:\*\* \[names] · \*\*Topic:\*\* \[topic] · \*\*Tier:\*\* \[tier]
+\*\*Team:\*\* \[Jacob Rodriguez, Vaishnavi Pavuluri, Gabe Gilbert, Huy Tran, Josiah Noe Perez] · \*\*Topic:\*\* \[Finance] · \*\*Tier:\*\* \[1]
 
 
 
@@ -19,7 +19,7 @@ Fill this in last.
 \## Question
 
 \- The shared question for your topic
-
+How do different types of assets hold up in various market conditions?
 \- Your specific question, in one sentence
 
 \- Why it's worth answering (1–2 sentences)
