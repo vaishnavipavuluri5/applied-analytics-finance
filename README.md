@@ -2,7 +2,7 @@
 
 \*\*Team:\*\* \[Jacob Rodriguez, Vaishnavi Pavuluri, Gabe Gilbert, Huy Tran, Josiah Noe Perez] · \*\*Topic:\*\* \[Finance] · \*\*Tier:\*\* \[1]
 
-
+edit 
 
 \## TL;DR
 
