@@ -33,9 +33,9 @@ plt.figure()        # chart 2 gets its own window
 ax2 = stats_df["Positive Percentage"].plot(
     kind='bar', color='green',
     title='% of Recessions with Positive Returns')
-ax2.bar_label(ax2.containers[0], fmt='%.0f%%')  # e.g. "57%"
+ax2.bar_label(ax2.containers[0], fmt='%.0f%%')
 ax2.set_ylim(0, 110)
 plt.ylabel('Positive Percentage (%)')
 plt.tight_layout()
 
-plt.show()          # open both chart windows
+plt.show()
