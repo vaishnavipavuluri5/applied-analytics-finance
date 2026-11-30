@@ -1,6 +1,6 @@
 \# \[Group 2: Finance & Assets Data Visualization]
 
-\*\*Team:\*\* \[Jacob Rodriguez, Vaishnavi Pavuluri, Gabe Gilbert, Huy Tran, Josiah Noe Perez] · \*\*Topic:\*\* \[Finance] · \*\*Tier:\*\* \[1]
+\*\*Team:\*\* \[Jacob Rodriguez, Vaishnavi Pavuluri, Gabe Gilbert, Huy Tran] · \*\*Topic:\*\* \[Finance] · \*\*Tier:\*\* \[1]
 
 edit 
 
