@@ -1,0 +1,33 @@
+investment_type,recession_period,correlation,annualized_return,standard_deviation,sharpe_ratio,gdp_decline
+60/40 Portfolio,March 2001 to Nov 2001,0.99,-1.5,10.83,-0.45,-0.3
+Diversified Portfolio,March 2001 to Nov 2001,0.95,-2.91,9.47,-0.73,-0.3
+Stocks,Jan 1980 to July 1980,1.0,16.39,20.06,0.8,-2.2
+Stocks,Dec 2007 to June 2009,1.0,-23.63,24.71,-1.0,-5.1
+60/40 Portfolio,Nov 1973 to March 1975,0.99,-4.36,14.61,-0.75,-3.2
+60/40 Portfolio,July 1981 to Nov 1982,0.97,15.9,13.71,0.25,-2.7
+Diversified Portfolio,Nov 1973 to March 1975,,,,,-3.2
+Diversified Portfolio,July 1981 to Nov 1982,0.9,12.07,12.3,-0.01,-2.7
+Stocks,Aug 1929 to March 1933,1.0,-31.13,46.27,,-26.7
+Bonds,Aug 1929 to March 1933,0.07,4.94,3.13,,-26.7
+Bonds,Jan 1980 to July 1980,0.16,8.01,20.17,0.17,-2.2
+Bonds,Dec 2007 to June 2009,0.34,5.14,4.86,0.8,-5.1
+Bonds,Nov 1973 to March 1975,-0.02,5.8,4.68,-0.4,-3.2
+Bonds,July 1981 to Nov 1982,0.65,24.76,9.81,1.04,-2.7
+60/40 Portfolio,Aug 1929 to March 1933,0.99,-17.21,25.52,,-26.7
+Diversified Portfolio,Aug 1929 to March 1933,,,,,-26.7
+Stocks,March 2001 to Nov 2001,1.0,-7.26,21.29,-0.53,-0.3
+60/40 Portfolio,July 1990 to March 1991,1.0,8.6,11.51,0.4,-1.4
+60/40 Portfolio,Feb 2020 to Apr 2020,,-4.81,,,-19.2
+Diversified Portfolio,July 1990 to March 1991,0.92,6.53,9.95,0.19,-1.4
+Diversified Portfolio,Feb 2020 to Apr 2020,,-6.93,,,-19.2
+Stocks,July 1990 to March 1991,1.0,7.64,18.29,0.24,-1.4
+Stocks,Feb 2020 to Apr 2020,,-10.1,,,-19.2
+Bonds,July 1990 to March 1991,0.55,9.1,3.2,1.48,-1.4
+Bonds,Feb 2020 to Apr 2020,,2.98,,,-19.2
+Stocks,Nov 1973 to March 1975,1.0,-13.12,26.28,-0.7,-3.2
+Stocks,July 1981 to Nov 1982,1.0,10.0,18.66,-0.06,-2.7
+60/40 Portfolio,Jan 1980 to July 1980,0.88,13.04,15.65,0.66,-2.2
+60/40 Portfolio,Dec 2007 to June 2009,0.99,-11.36,14.83,-0.81,-5.1
+Diversified Portfolio,Jan 1980 to July 1980,0.87,12.21,19.19,0.5,-2.2
+Diversified Portfolio,Dec 2007 to June 2009,0.94,-10.0,17.7,-0.57,-5.1
+Bonds,March 2001 to Nov 2001,-0.56,6.43,4.03,1.24,-0.3
