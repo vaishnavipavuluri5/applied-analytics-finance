@@ -16,6 +16,7 @@ sd = df.pivot(index="investment_type", columns="recession_period", values="stand
 
 # Keep only recessions where every investment has both a return and a risk figure,
 # so the averages compare the same periods (this leaves 5 of the 8 recessions)
+
 common = [p for p in ret.columns if ret[p].notna().all() and sd[p].notna().all()]
 avg_ret = ret.loc[ORDER, common].mean(axis=1)
 avg_sd = sd.loc[ORDER, common].mean(axis=1)
