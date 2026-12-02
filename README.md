@@ -54,6 +54,17 @@ How do different types of assets hold up in various market conditions?
 
 For each finding:
 
+Diversification did not reduce the number of negative periods, but it did consistently lessen damage. Bonds provided most of the protection:
+
+"When it comes to protecting overall portfolio value from recessionary dips, bonds are pretty clearly the most effective option. Diversification portfolios see improved results when compared to stocks, but much of that improvement comes from the bonds within the portfolio."
+
+Bonds gave the best balance of risk and return during recessions:
+
+"Bonds experienced the lowest risk figures, along with the highest return figures."
+
+
+
+
 \- One sentence stating what you found
 
 \- The figure that shows it (from figures/)
