@@ -9,21 +9,25 @@ edit
 Fill this in last.
 
 \- The answer to your question, in one sentence
+Out of all assets observed, bonds were the least affected by market recessions and should be the central investment of a portfolio. 
 
 \- The strongest piece of evidence for it
+Bonds had positive returns during all recessions and were among the least volatile assets.
 
 \- One thing that surprised you
-
+I was surprised that stocks performed significantly worse than other asset classes during recessions, experiencing substantial negative returns and high volatility. 
 
 
 \## Question
 
 \- The shared question for your topic
 How do different types of assets hold up in various market conditions?
+
 \- Your specific question, in one sentence
+Which asset classes perform most consistently during economic recessions, and how does portfolio diversification affect investment risk and returns?
 
 \- Why it's worth answering (1–2 sentences)
-
+This question is worth answering because it helps investors understand which assets are more resilient during economic downturns and how diversification can help reduce losses and manage investment risk.
 
 
 \## Data
