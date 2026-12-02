@@ -94,31 +94,20 @@ We approached the main research question by breaking it down into smaller, more 
 
 ## Findings
 
+\- What you found
+
+Greater recession severity is associated with lower returns for most asset classes, while defensive assets demonstrate the most resilience.
+
+Bonds have generally performed well during recessions, while stocks have experienced significant declines. Cash, Gold, Core bonds, and Long term treasuries are all safer assets during a recession.
 
 Diversification did not reduce the number of negative periods, but it did consistently lessen damage. Bonds provided most of the protection. This tell us that when it comes to protecting overall portfolio value from recessionary dips, bonds are pretty clearly the most effective option. Diversification portfolios see improved results when compared to stocks, but much of that improvement comes from the bonds within the portfolio."
 
-Bonds gave the best balance of risk and return during recessions. This was illustrated through bonds experiencing the lowest risk metrics, along with the highest return metrics.
-
-Bonds have generally performed well during recessions, while stocks have experienced significant declines. 
-
-"Cash, Gold, Core bonds, and Long term treasuries are safer assets during a recession"
+Bonds gave the best balance of risk and return during recessions. This was illustrated through bonds experiencing the lowest risk metrics, along with the highest return metrics. 
 
 
+\- End with a short answer to your question.
 
-
-\- One sentence stating what you found
-
-\- The figure that shows it (from figures/)
-
-\- 2–3 sentences on what it means
-
-
-
-End with a short answer to your question.
-
-We found that out of all assets observed, bonds were the least affected by market recessions. 
-
-With this observation, we concluded that within a diversified portfolio, assets bonds should be the central part of a portfolio if the overall goal is value stability. 
+We found that out of all assets observed, bonds were the least affected by market recessions. With this observation, we concluded that within a diversified portfolio, assets bonds should be the central part of a portfolio if the overall goal is value stability. 
 
 
 
