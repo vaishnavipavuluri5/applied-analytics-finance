@@ -28,17 +28,54 @@ How do different types of assets hold up in various market conditions?
 
 \## Data
 
-\- Source name and link
+\- Source: MorningStar - https://www.morningstar.com/portfolios/which-asset-types-have-held-up-best-recessions (includes Asset Class Returns During Recessionary Periods dataset and Risk, Returns, and Correlations During Recessionary Periods dataset)
 
-\- Time range and size (e.g. "NBA games, 2015–2025, \~12k rows")
+\- Time range and size: Both datasets cover eight historical economic recessions between August 1929 and April 2020.
 
-\- What one row represents
+\- What one row represents: In asset_returns_clean.csv, one row represents one asset class during one recessionary period. In risk_returns_clean.csv, one row represents one investment type during one recessionary period.
 
-\- The key columns you actually use, with a short description of each
+\- The key columns you actually use, with a short description of each:
+
+Asset Class Returns Dataset:
+* asset_class: specific asset class such as gold, cash, etc.
+* recession_period: start and end dates of the recession
+* asset_return: percentage return of the asset during the recession
+* gdp_decline: percentage decline in GDP from peak to trough, used to measure recession severity
+* asset_category: broader asset classification - Stocks, Bonds and Cash, or Real Assets
+
+Risk and Returns Dataset:
+* investment_type: type of investment/portfolio
+* recession_period: start and end dates of the recession
+* correlation: correlation with stock returns
+* annualized_return: annualized percentage return of the investment
+* standard_deviation: measure of investment return volatility
+* sharpe_ratio: measure of risk-adjusted investment performance
+* gdp_decline: percentage decline in GDP from peak to trough
 
 \- What you cleaned and why (dropped rows, filled missing values, merges)
+We used SQL (DuckDB) through the DBCode extension in VS Code to clean and prepare both raw CSV datasets for Python analysis.
 
+Key Processing Steps:
 
+Removed unnecessary rows: Removed redundant headers and section labels that were not actual observations.
+
+Standardized missing values: Converted n/a entries to NULL values. Missing observations were preserved.
+
+Cleaned inconsistent formatting: Removed HTML tags and standardized negative signs to allow numerical analysis.
+
+Restructured datasets: Used UNPIVOT to transform recession periods from separate columns into individual rows, for easier analysis.
+
+Converted data types: Converted financial metrics and GDP decline values from strings to numerical data types.
+
+Organized financial metrics: Used conditional statements and aggregation to restructure correlation, annualized return, standard deviation, and Sharpe ratio into separate columns.
+
+Integrated GDP decline data: Used SQL joins to associate each observation with the corresponding recession's GDP decline.
+
+Categorized asset classes: Created broader asset categories to compare between stocks, bonds and cash, and real assets.
+
+Validated and exported data: Checked dataset dimensions, missing values, and column data types before exporting the processed datasets as CSV files.
+
+The processed datasets were saved in data/processed/ and imported into Python using Pandas for exploratory data analysis, statistical summaries, and visualization with Matplotlib.
 
 \## Approach
 
