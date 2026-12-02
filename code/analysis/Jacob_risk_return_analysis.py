@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-CSV_PATH = sys.argv[1] if len(sys.argv) > 1 else "risk_returns_clean.csv"
+CSV_PATH = sys.argv[1] if len(sys.argv) > 1 else "data/processed/risk_returns_clean.csv"
 ORDER = ["Stocks", "60/40 Portfolio", "Diversified Portfolio", "Bonds"]
 
 # --- Load: rows = investment types, columns = recessions ---------------------

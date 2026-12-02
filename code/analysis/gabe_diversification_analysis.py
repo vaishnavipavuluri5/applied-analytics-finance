@@ -10,7 +10,7 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 
-CSV_PATH = "risk_returns_clean.csv"
+CSV_PATH = "data/processed/risk_returns_clean.csv"
 OUT_DIR = "."
 
 TYPES = ["Stocks", "Bonds", "60/40 Portfolio", "Diversified Portfolio"]
