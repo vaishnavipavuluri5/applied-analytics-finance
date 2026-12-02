@@ -80,12 +80,15 @@ The processed datasets were saved in data/processed/ and imported into Python us
 \## Approach
 
 \- How you explored the data first (EDA)
+
 We first cleaned the data to make it easier to analyze. Then examined high points of each asset type and compared them with others. Additionally, analyzed those with the lowest volatility. Finally, we plotted the clean datasets to see if we could find any trends within the charts
 
 \- Where and how you used SQL
+
 Utilized SQL to clean the data and fill missing values with NULL. Once this was done, we were able to create charts with Python to further analyze the data.
 
 \- The method you used to answer the question, and why it fits
+
 We broke the question into smaller, more specific questions. Then, after answering those specific questions with the data and charts, we created a theory based on the answers to the big question. It fits, as we utilized 2 datasets, giving us a lot of data to work with and analyze so we could go more specific than the broader question gave us.
 
 
