@@ -1,44 +1,41 @@
-\# \[Group 2: Finance & Assets Data Visualization]
+# Group 2: Finance & Assets Data Visualization
 
-\*\*Team:\*\* \[Jacob Rodriguez, Vaishnavi Pavuluri, Gabe Gilbert, Huy Tran] · \*\*Topic:\*\* \[Finance] · \*\*Tier:\*\* \[1]
+**Team:** Jacob Rodriguez, Vaishnavi Pavuluri, Gabe Gilbert, Huy Tran\
+**Topic:** Finance\
+**Tier:** 1 
 
-edit 
+## TL;DR
 
-\## TL;DR
-
-Fill this in last.
-
-\- The answer to your question, in one sentence:
+\- **Answer to question, in one sentence**:
 Out of all assets observed, bonds were the least affected by market recessions and should be the central investment of a portfolio. 
 
-\- The strongest piece of evidence for it:
+\- **The strongest piece of evidence**:
 Bonds had positive returns during all recessions and were among the least volatile assets.
 
-\- One thing that surprised you:
-I was surprised that stocks performed significantly worse than other asset classes during recessions, experiencing substantial negative returns and high volatility. 
+\- **One thing that surprised us**:
+We were surprised that stocks performed significantly worse than other asset classes during recessions, experiencing substantial negative returns and high volatility. 
 
+## Question
 
-\## Question
-
-\- The shared question for your topic:
+\- **The shared question for your topic**:
 How do different types of assets hold up in various market conditions?
 
-\- Your specific question:
+\- **Our specific question**:
 Which asset classes perform most consistently during economic recessions, and how does portfolio diversification affect investment risk and returns?
 
-\- Why it's worth answering:
+\- **Why it's worth answering**:
 This question is worth answering because it helps investors understand which assets are more resilient during economic downturns and how diversification can help reduce losses and manage investment risk.
 
 
-\## Data
+## Data
 
-\- Source: MorningStar - https://www.morningstar.com/portfolios/which-asset-types-have-held-up-best-recessions (includes Asset Class Returns During Recessionary Periods dataset and Risk, Returns, and Correlations During Recessionary Periods dataset)
+\- **Source**: MorningStar - https://www.morningstar.com/portfolios/which-asset-types-have-held-up-best-recessions (includes Asset Class Returns During Recessionary Periods dataset and Risk, Returns, and Correlations During Recessionary Periods dataset)
 
-\- Time range and size: Both datasets cover eight historical economic recessions between August 1929 and April 2020.
+\- **Time range and size**: Both datasets cover eight historical economic recessions between August 1929 and April 2020.
 
-\- What one row represents: In asset_returns_clean.csv, one row represents one asset class during one recessionary period. In risk_returns_clean.csv, one row represents one investment type during one recessionary period.
+\- **What one row represents**: In asset_returns_clean.csv, one row represents one asset class during one recessionary period. In risk_returns_clean.csv, one row represents one investment type during one recessionary period.
 
-\- The key columns you actually use, with a short description of each:
+\- **Key columns**:
 
 Asset Class Returns Dataset:
 * asset_class: specific asset class such as gold, cash, etc.
@@ -56,7 +53,7 @@ Risk and Returns Dataset:
 * sharpe_ratio: measure of risk-adjusted investment performance
 * gdp_decline: percentage decline in GDP from peak to trough
 
-\- What you cleaned and why (dropped rows, filled missing values, merges)
+\- **Data Cleaning** \
 We used SQL (DuckDB) through the DBCode extension in VS Code to clean and prepare both raw CSV datasets for Python analysis.
 
 Key Processing Steps:
@@ -81,23 +78,21 @@ Validated and exported data: Checked dataset dimensions, missing values, and col
 
 The processed datasets were saved in data/processed/ and imported into Python using Pandas for exploratory data analysis, statistical summaries, and visualization with Matplotlib.
 
-\## Approach
+## Approach
 
-\- How you explored the data first (EDA)
+\- How we explored the data first (EDA)
 
 We began by cleaning and organizing the datasets to make them easier to analyze. We then examined the peak values of each asset category and compared their performance against one another. We also identified which assets had the lowest volatility to better understand their relative stability. Finally, we created visualizations using the cleaned datasets to identify potential trends, patterns, and relationships.
 
-\- Where and how you used SQL
+\- Where and how we used SQL
 
 We used SQL during the data-cleaning process to organize the data and handle missing values by replacing them with NULL. Once the data was cleaned, we imported it into Python, where we created charts and visualizations to further explore and analyze the data.
 
-\- The method you used to answer the question, and why it fits
+\- The method used to answer the question, and why it fits
 
 We approached the main research question by breaking it down into smaller, more specific questions that could be answered using our datasets. We then used data analysis and visualizations to answer each question before combining our findings to develop an overall conclusion. This approach worked well because we used two datasets, giving us a broader range of information to analyze. By examining specific aspects of the data rather than focusing only on the broader question, we were able to develop a more detailed and evidence-based conclusion.
 
-
-
-\## Findings
+## Findings
 
 For each finding:
 
@@ -124,7 +119,7 @@ End with a short answer to your question.
 
 
 
-\## How to Run
+## How to Run
 
 1\. Install: `pip install -r requirements.txt`
 
