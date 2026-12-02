@@ -118,17 +118,41 @@ End with a short answer to your question.
 
 1\. Install: `pip install -r requirements.txt`
 
+The primary Python libraries used in this project are Pandas and Matplotlib. DuckDB is used for SQL-based data cleaning and processing.
+
 2\. Get the data (link or command, if it's not in the repo)
+
+The raw datasets are included in the repository under data/raw/. The cleaned datasets are in the data/processed/ directory:
+
+asset_returns_clean.csv
+
+risk_returns_clean.csv
 
 3\. Run the cleaning code (name the file)
 
+Open the project in VS Code and connect to DuckDB using the DBCode extension.
+
+Excute the SQL cleaning files to transform the raw datasets into processed CSV files. The processed CSV files are already included in the repository, so this step may be skipped if only focused on analysis and visualizations.
+
 4\. Run the analysis code (name the file)
 
+From the root directory of the repository:
 
+Asset Class Performance
 
+python code/analysis/Performance-of-Asset-Classes.py
 
-<<<<<<< HEAD
-=======
-Our project is about finance
->>>>>>> e1f395830825b93a9b028b3371fa6d45c2ec6c87
+Recession Severity Analysis
+
+python code/analysis/Recession-Severity.py
+
+Portfolio Diversification Analysis
+
+python code/analysis/gabe_diversification_analysis.py
+
+Risk-Return Analysis
+
+python code/analysis/Jacob_risk_return_analysis.py
+
+These scripts generate statistical summaries and visualizations used to answer our research question.
 
