@@ -81,16 +81,15 @@ The processed datasets were saved in data/processed/ and imported into Python us
 
 \- How you explored the data first (EDA)
 
-We first cleaned the data to make it easier to analyze. Then examined high points of each asset type and compared them with others. Additionally, analyzed those with the lowest volatility. Finally, we plotted the clean datasets to see if we could find any trends within the charts
+We began by cleaning and organizing the datasets to make them easier to analyze. We then examined the peak values of each asset category and compared their performance against one another. We also identified which assets had the lowest volatility to better understand their relative stability. Finally, we created visualizations using the cleaned datasets to identify potential trends, patterns, and relationships.
 
 \- Where and how you used SQL
 
-Utilized SQL to clean the data and fill missing values with NULL. Once this was done, we were able to create charts with Python to further analyze the data.
+We used SQL during the data-cleaning process to organize the data and handle missing values by replacing them with NULL. Once the data was cleaned, we imported it into Python, where we created charts and visualizations to further explore and analyze the data.
 
 \- The method you used to answer the question, and why it fits
 
-We broke the question into smaller, more specific questions. Then, after answering those specific questions with the data and charts, we created a theory based on the answers to the big question. It fits, as we utilized 2 datasets, giving us a lot of data to work with and analyze so we could go more specific than the broader question gave us.
-
+We approached the main research question by breaking it down into smaller, more specific questions that could be answered using our datasets. We then used data analysis and visualizations to answer each question before combining our findings to develop an overall conclusion. This approach worked well because we used two datasets, giving us a broader range of information to analyze. By examining specific aspects of the data rather than focusing only on the broader question, we were able to develop a more detailed and evidence-based conclusion.
 
 
 
