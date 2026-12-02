@@ -26,7 +26,7 @@ How do different types of assets hold up in various market conditions?
 \- Your specific question, in one sentence
 Which asset classes perform most consistently during economic recessions, and how does portfolio diversification affect investment risk and returns?
 
-\- Why it's worth answering (1–2 sentences)
+\- Why it's worth answering
 This question is worth answering because it helps investors understand which assets are more resilient during economic downturns and how diversification can help reduce losses and manage investment risk.
 
 
