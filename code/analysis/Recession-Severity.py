@@ -1,7 +1,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-asset_data = pd.read_csv('asset_returns_clean.csv')
+asset_data = pd.read_csv('data/processed/asset_returns_clean.csv')
 
 print(asset_data.head())
 

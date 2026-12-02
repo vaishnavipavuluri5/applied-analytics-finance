@@ -5,7 +5,7 @@ pd.set_option('display.max_columns', None)
 pd.set_option('display.width', None)
 
 # Import SQL-cleaned dataset
-asset_data = pd.read_csv('asset_returns_clean.csv')
+asset_data = pd.read_csv('data/processed/asset_returns_clean.csv')
 
 # Group returns by asset class
 grouped = asset_data.groupby('asset_class')['asset_return']
